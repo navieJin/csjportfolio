@@ -97,19 +97,7 @@ const menuButton = document.querySelector('.menu-toggle');
   };
   const dialog = document.querySelector('.project-dialog');
   const dialogImage = document.querySelector('#dialog-image');
-  // document.querySelectorAll('[data-project]').forEach(card => card.addEventListener('click', () => {
-  //   const project = projects[card.dataset.project];
-  //   if (!project) return;
-  //   document.querySelector('#dialog-title').textContent = project.title;
-  //   document.querySelector('#dialog-type').textContent = project.type;
-  //   document.querySelector('#dialog-description').textContent = project.description;
-  //   document.querySelector('#dialog-info').textContent = project.info;
-  //   document.querySelector('#dialog-contribution').textContent = project.contribution;
-  //   document.querySelector('#dialog-concept').textContent = project.concept;
-  //   dialogImage.src = project.video;
-  //   document.querySelector('#dialog-tags').innerHTML = project.tags.map(tag => `<span>${tag}</span>`).join('');
-  //   dialog.showModal();
-  // }));
+
   // NEXT, PREVIOUS 삽입
     const projectIds = Object.keys(projects);   // zerg, stress, demon, scon, toxic 순서
   let currentId = null;
