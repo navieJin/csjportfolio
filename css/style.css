@@ -82,7 +82,8 @@ button {
 }
 
 .site-shell {
-    overflow: hidden
+    overflow: hidden;   /* 아주 오래된 브라우저용 */
+    overflow: clip      /* 같은 효과로 잘라내되 sticky는 동작하게 함 */
 }
 
 .site-header {
