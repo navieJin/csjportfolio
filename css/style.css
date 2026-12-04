@@ -279,7 +279,18 @@ button {
 
 .featured-grid {
     overflow: hidden;
-    /* margin-right: calc(50% - 50vw) 슬라이드 오른쪽이 보이는 부분*/
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none
+}
+
+.featured-grid.dragging {
+    cursor: grabbing
+}
+
+.featured-grid img {
+    -webkit-user-drag: none
 }
 
 .featured-track {
