@@ -38,5 +38,13 @@
     "category": "TYPOGRAPHY",
     "title": "TOXIC",
     "description": "타이포그래피 영상"
+  },
+  {
+    "id": "animal",
+    "image": "assets/animal.png",
+    "alt": "Abandoned dog",
+    "category": "INFOGRAPHIC",
+    "title": "동물보호 관리시스템",
+    "description": "유기견 보호 인포그래픽 영상"
   }
 ]

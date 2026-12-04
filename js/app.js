@@ -12,7 +12,7 @@ const menuButton = document.querySelector('.menu-toggle');
     zerg: { title: 'ZERG`S DAY',
       type: 'YOUTUBE PROMOTION VIDEO',
       description: '스타크래프트 게임 플레이를 소재로 구성한 유튜브 프로모션 영상입니다.',
-      image: 'assets/zerg-detail.jpg',
+      image: 'assets/zerg.jpg',
       video:'https://www.youtube.com/embed/gzr2dd4GUfE?si=YYzMIBBuzwEh6CWJ',
       tags: ['VIDEO EDITING', 'STARCRAFT', 'PROMOTION'],
       info: '1920*1080, 29.97 FPS, 17 Days, 1인 제작',
@@ -24,7 +24,7 @@ const menuButton = document.querySelector('.menu-toggle');
     stress: { title: 'STRESS OFF!',
       type: 'INFOGRAPHIC · 2D MOTION',
       description: '일상에서 마주하는 스트레스와 나를 위한 작은 휴식의 순간을 2D 그래픽으로 표현한 인포그래픽 영상입니다.',
-      image: 'assets/stress-detail.jpg',
+      image: 'assets/stress.jpg',
       video:'https://www.youtube.com/embed/-7gzcYI66Us?si=5EpR-r-ULy7TFXvu',
       tags: ['INFOGRAPHIC', '2D MOTION', 'AFTER EFFECTS', 'LIFE STYLE', 'HEALING'],
       info: '1920*1080, 29.97 FPS, 3 Days, 1인 제작',
@@ -63,6 +63,16 @@ const menuButton = document.querySelector('.menu-toggle');
       concept: '유해한 욕망, 흔들리는 자아 - 인간 내면에 존재하는 욕망과 불안, '+
        '혼란이 점점 심화되면서 결국 자신을 지배하고 파괴하는 과정을 타이포그래피로 표현한 작품. '+
        '"보이지 않는 인간의 내면적 독성과 욕망을 타이포그래피의 움직임으로 시각화하다."'
+    },
+    animal: { title: '동물보호 관리시스템',
+      type: 'INFOGRAPHIC · 2D MOTION',
+      description: '유기견을 소재로 구성한 인포그래픽 영상입니다.',
+      image: 'assets/animal.png',
+      video:'https://www.youtube.com/embed/vZH9X0mBltg?si=TqWMVk9JWg_NmLpp',
+      tags: ['INFOGRAPHIC', 'ABANDONED DOG', 'ANIMAL', '2D MOTION'] ,
+      info: '1920*1080, 29.97 FPS, 2 Days, 3인 제작',
+      contribution: 'After Effects - 100%',
+      concept: '반려동물 양육 가구가 늘어나는 만큼 유기되는 반려견도 계속 생겨나고 있습니다. 이 영상은 유기견 문제를 어렵고 무거운 이야기가 아니라 누구나 쉽게 이해할 수 있는 시각 언어로 전달하기 위해 기획했습니다.'
     }
   };
   const dialog = document.querySelector('.project-dialog');
