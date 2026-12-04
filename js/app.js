@@ -1,0 +1,138 @@
+const menuButton = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.main-nav');
+  menuButton.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    nav.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false');
+  }));
+
+  const projects = {
+    zerg: { title: 'ZERG`S DAY',
+      type: 'YOUTUBE PROMOTION VIDEO',
+      description: '스타크래프트 게임 플레이를 소재로 구성한 유튜브 프로모션 영상입니다.',
+      image: 'assets/zerg-detail.jpg',
+      video:'https://www.youtube.com/embed/gzr2dd4GUfE?si=YYzMIBBuzwEh6CWJ',
+      tags: ['VIDEO EDITING', 'STARCRAFT', 'PROMOTION'],
+      info: '1920*1080, 29.97 FPS, 17 Days, 1인 제작',
+      contribution: 'After Effects - 100%',
+      concept: '스타크래프트 1:1 시청자 매칭 리그 DNTV 유튜브 홍보영상으로, '+ 
+      '전 레전드 저그 프로게이머 ‘박태민’을 초청하여 [저그의 날]을 지정. '+
+      'DNTV 시청자들과 박태민이 함께하고, 즐길 수 있으며 기대감을 높이기 위해 영상을 제작.'
+    },
+    stress: { title: 'STRESS OFF!',
+      type: 'INFOGRAPHIC · 2D MOTION',
+      description: '일상에서 마주하는 스트레스와 나를 위한 작은 휴식의 순간을 2D 그래픽으로 표현한 인포그래픽 영상입니다.',
+      image: 'assets/stress-detail.jpg',
+      video:'https://www.youtube.com/embed/-7gzcYI66Us?si=5EpR-r-ULy7TFXvu',
+      tags: ['INFOGRAPHIC', '2D MOTION', 'AFTER EFFECTS', 'LIFE STYLE', 'HEALING'],
+      info: '1920*1080, 29.97 FPS, 3 Days, 1인 제작',
+      contribution: 'After Effects - 50% || Premiere - 10% || GOOGLE FLOW - 30% || ElevenLabs - 10%',
+      concept: 'STRESS OFF!' + ' 스트레스를 끄고, 나를 켜다'
+    },
+    demon: { title: '마왕의 게임',
+      type: 'NOVEL PROMOTION',
+      description: '소설의 세계관과 주요 장면을 영상으로 소개하기 위한 티저 기획 프로젝트입니다.',
+      image: 'assets/demon.jpg',
+      video:'https://www.youtube.com/embed/tG8ZLfn70Gk?si=VxAGtPZT34A_pWlp',
+      tags: ['TEASER', 'STORYTELLING', 'AI CONTENT'] ,
+      info: '1920*1080, 29.97 FPS, 5 Days, 1인 제작',
+      contribution: 'After Effects - 35% || Photoshop - 10% || Premiere Pro - 5% || ChatGPT - 20% || Google Flow - 20% ||Suno Ai - 5% || Elevenlabs - 5%',
+      concept: '소설의 내용을 영상화 하여, 독자들이 기대할 수 있도록 티저영상을 제작.'
+    },
+    scon: { title: 'SCON',
+      type: 'BRAND PROMOTION',
+      description: '브랜드의 인상과 메시지를 타이포그래피 및 영상 요소로 구성한 프로젝트입니다.',
+      image: 'assets/scon.jpg',
+      video:'https://www.youtube.com/embed/C2LF6KuvrLI?si=PYgVI68rwnpw8KXz',
+      tags: ['BRANDING', 'VIDEO', 'MOTION'],
+      info: '1920*1080, 29.97 FPS, 4 Days, 1인 제작',
+      contribution: 'After Effects - 80% || Photoshop - 10% || Premiere Pro - 10%',
+      concept: '일반 시청자에게는 버추얼 콘텐츠가 선사하는 신선한 즐거움과 가능성을,' 
+      + '기업 고객에게는 캐릭터IP와 버추얼 기술을 활용한 새로운 브랜드커뮤니케이션의 가능성을 제시한다.'
+    },
+    toxic: { title: 'TOXIC',
+      type: 'TYPOGRAPHY',
+      description: '타이포그래피의 형태와 리듬을 활용해 시각적 분위기를 전달하는 영상 작업입니다.',
+      image: 'assets/toxic.jpg',
+      video:'https://www.youtube.com/embed/Fje7Ta8GEJ4?si=ryY9UqYlLHi6DgQe',
+      tags: ['TYPOGRAPHY', 'MOTION GRAPHIC'] ,
+      info: '1920*1080, 29.97 FPS, 2 Days, 1인 제작',
+      contribution: 'After Effects - 100%',
+      concept: '유해한 욕망, 흔들리는 자아 - 인간 내면에 존재하는 욕망과 불안, '+
+       '혼란이 점점 심화되면서 결국 자신을 지배하고 파괴하는 과정을 타이포그래피로 표현한 작품. '+
+       '"보이지 않는 인간의 내면적 독성과 욕망을 타이포그래피의 움직임으로 시각화하다."'
+    }
+  };
+  const dialog = document.querySelector('.project-dialog');
+  const dialogImage = document.querySelector('#dialog-image');
+  // document.querySelectorAll('[data-project]').forEach(card => card.addEventListener('click', () => {
+  //   const project = projects[card.dataset.project];
+  //   if (!project) return;
+  //   document.querySelector('#dialog-title').textContent = project.title;
+  //   document.querySelector('#dialog-type').textContent = project.type;
+  //   document.querySelector('#dialog-description').textContent = project.description;
+  //   document.querySelector('#dialog-info').textContent = project.info;
+  //   document.querySelector('#dialog-contribution').textContent = project.contribution;
+  //   document.querySelector('#dialog-concept').textContent = project.concept;
+  //   dialogImage.src = project.video;
+  //   document.querySelector('#dialog-tags').innerHTML = project.tags.map(tag => `<span>${tag}</span>`).join('');
+  //   dialog.showModal();
+  // }));
+  // NEXT, PREVIOUS 삽입
+    const projectIds = Object.keys(projects);   // zerg, stress, demon, scon, toxic 순서
+  let currentId = null;
+
+  // 팝업 내용 채우기
+  function fillDialog(id) {
+    const project = projects[id];
+    if (!project) return;
+    currentId = id;
+    document.querySelector('#dialog-title').textContent = project.title;
+    document.querySelector('#dialog-type').textContent = project.type;
+    document.querySelector('#dialog-description').textContent = project.description;
+    document.querySelector('#dialog-info').textContent = project.info;
+    document.querySelector('#dialog-contribution').textContent = project.contribution;
+    document.querySelector('#dialog-concept').textContent = project.concept;
+    dialogImage.src = project.video;
+    document.querySelector('#dialog-tags').innerHTML = project.tags.map(tag => `<span>${tag}</span>`).join('');
+  }
+
+  // 카드 클릭 → 해당 작품으로 팝업 열기
+  document.querySelectorAll('[data-project]').forEach(card => card.addEventListener('click', () => {
+    fillDialog(card.dataset.project);
+    dialog.showModal();
+  }));
+
+  // 이전 / 다음 작품 (처음과 끝은 서로 이어짐)
+  const goTo = (step) => {
+    const i = projectIds.indexOf(currentId);
+    fillDialog(projectIds[(i + step + projectIds.length) % projectIds.length]);
+  };
+  document.querySelector('.dialog-next').addEventListener('click', () => goTo(1));
+  document.querySelector('.dialog-prev').addEventListener('click', () => goTo(-1));
+
+  // 팝업을 닫으면 영상 재생 중지
+  dialog.addEventListener('close', () => { dialogImage.src = ''; });
+  // NEXT, PREVIOUS 삽입 완료
+  
+  document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && dialog.open) dialog.close(); });
+
+  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  const sections = [...document.querySelectorAll('#about, #works, #contact')];
+  const navObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      document.querySelectorAll('.main-nav a').forEach(a => a.classList.toggle('active', a.dataset.nav === entry.target.id));
+    }
+  }), { rootMargin: '-35% 0px -55% 0px' });
+  sections.forEach(section => navObserver.observe(section));
+
+
+

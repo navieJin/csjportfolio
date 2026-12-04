@@ -1,0 +1,42 @@
+[
+  {
+    "id": "zerg",
+    "image": "assets/zerg.jpg",
+    "alt": "ZERG`S DAY",
+    "category": "VIDEO PROMOTION",
+    "title": "ZERG`S DAY",
+    "description": "유튜브 프로모션 영상"
+  },
+  {
+    "id": "stress",
+    "image": "assets/stress.jpg",
+    "alt": "Stress Off",
+    "category": "INFOGRAPHIC",
+    "title": "STRESS OFF!",
+    "description": "스트레스를 끄고, 나를 켜다"
+  },
+  {
+    "id": "demon",
+    "image": "assets/demon.jpg",
+    "alt": "마왕의 게임",
+    "category": "PROMOTION",
+    "title": "마왕의 게임",
+    "description": "소설 티저 영상 기획"
+  },
+  {
+    "id": "scon",
+    "image": "assets/scon.jpg",
+    "alt": "SCON",
+    "category": "BRANDING",
+    "title": "SCON",
+    "description": "브랜드 홍보 영상"
+  },
+  {
+    "id": "toxic",
+    "image": "assets/toxic.jpg",
+    "alt": "Toxic",
+    "category": "TYPOGRAPHY",
+    "title": "TOXIC",
+    "description": "타이포그래피 영상"
+  }
+]
