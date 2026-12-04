@@ -83,7 +83,17 @@ const menuButton = document.querySelector('.menu-toggle');
       info: '1920*1080, 29.97 FPS, 3 Days, 2인 제작',
       contribution: 'After Effects - 70%, Premiere Pro - 30%',
       concept: '농수산 및 축산 지역특산물의 가치를 보호하는 지리적표시를 등록대상자와 관리자를 위해 필수 교육영상을 제작하고, 이 영상을 홍보하고자 만든 영상입니다.'
-    },    
+    },
+    AGE_RATING: { title: 'MINIATURE 3D 연령고지',
+      type: '3D GRAPHICS',
+      description: '기차와 버스가 운행하는 미니어처 교통 공간을 배경으로 제작한 3D 연령고지 영상입니다. 로우폴리 스타일의 아기자기한 오브젝트와 움직임을 활용하여 시청 연령 정보를 친근하게 전달합니다.',
+      image: 'assets/연령고지.png',
+      video:'https://www.youtube.com/embed/Y4zpFYtlV7c?si=9VcTbYRLUJC5elqh',
+      tags: ['3D GRAPHICS', 'BLENDER', 'LOW POLY', 'AGE RATING', '3D ANIMATION'] ,
+      info: '1920*1080, 29.97 FPS, 3 Days, 1인 제작',
+      contribution: 'Blender - 80%, After Effects - 10%, Premiere Pro - 10%',
+      concept: '기차와 버스가 운행하는 작은 미니어처 교통 세계를 구현하여 연령고지 정보를 친근하고 자연스럽게 전달하는 것을 목표로 제작. 로우폴리 스타일의 단순화된 형태와 밝고 부드러운 색감을 활용하여 아기자기한 공간을 구성하고, 카메라 이동과 오브젝트 애니메이션을 통해 시각적인 재미를 더함. 마지막에는 숫자 15를 강조하여 시청 연령 정보를 명확하게 전달하도록 연출.'
+    }        
   };
   const dialog = document.querySelector('.project-dialog');
   const dialogImage = document.querySelector('#dialog-image');
