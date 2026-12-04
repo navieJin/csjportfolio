@@ -39,11 +39,14 @@ async function loadJsonData() {
 
     // works 페이지
     const container02 = document.querySelector('.works-grid');
-
     try {
         const response = await fetch('./workData.json');
         const works = await response.json();
-
+        // 작품 수를 세서 "07 SELECTED PROJECTS" 자동 갱신
+        const countEl = document.getElementById('work-count');
+        if (countEl) {
+            countEl.textContent = `${String(works.length).padStart(2, '0')} SELECTED PROJECTS`;
+        }
         container02.innerHTML = works.map(work => `
       <button class="work-card reveal" data-project="${work.id}">
         <div class="work-image"><img src="${work.image}" alt="${work.alt || ''}"><span class="view-icon">↗</span></div>

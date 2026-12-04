@@ -279,7 +279,7 @@ button {
 
 .featured-grid {
     overflow: hidden;
-    margin-right: calc(50% - 50vw)
+    /* margin-right: calc(50% - 50vw) 슬라이드 오른쪽이 보이는 부분*/
 }
 
 .featured-track {
