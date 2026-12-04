@@ -46,5 +46,13 @@
     "category": "INFOGRAPHIC",
     "title": "동물보호 관리시스템",
     "description": "유기견 보호 인포그래픽 영상"
+  },
+  {
+    "id": "farm",
+    "image": "assets/지리적표시.png",
+    "alt": "지리적표시제도",
+    "category": "2D MOTION · TYPOGRAPHY",
+    "title": "지리적표시제도",
+    "description": "지리적표시제도 필수교육 홍보영상"
   }
 ]

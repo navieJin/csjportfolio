@@ -73,7 +73,17 @@ const menuButton = document.querySelector('.menu-toggle');
       info: '1920*1080, 29.97 FPS, 2 Days, 3인 제작',
       contribution: 'After Effects - 100%',
       concept: '반려동물 양육 가구가 늘어나는 만큼 유기되는 반려견도 계속 생겨나고 있습니다. 이 영상은 유기견 문제를 어렵고 무거운 이야기가 아니라 누구나 쉽게 이해할 수 있는 시각 언어로 전달하기 위해 기획했습니다.'
-    }
+    },
+    farm: { title: '지리적표시제도',
+      type: '2D MOTION · TYPOGRAPHY',
+      description: '회사에서 제작한 작품 중 하나로, 농수산물의 지리적표시제도에 대한 교육영상을 홍보하는 영상입니다.',
+      image: 'assets/지리적표시.png',
+      video:'https://www.youtube.com/embed/2Syt11MV8NY?si=37-3b_w_jkvXbyhT',
+      tags: ['TYPOGRAPHY', '2D MOTION', '지리적표시제도', '교육영상 홍보'] ,
+      info: '1920*1080, 29.97 FPS, 3 Days, 2인 제작',
+      contribution: 'After Effects - 70%, Premiere Pro - 30%',
+      concept: '농수산 및 축산 지역특산물의 가치를 보호하는 지리적표시를 등록대상자와 관리자를 위해 필수 교육영상을 제작하고, 이 영상을 홍보하고자 만든 영상입니다.'
+    },    
   };
   const dialog = document.querySelector('.project-dialog');
   const dialogImage = document.querySelector('#dialog-image');
