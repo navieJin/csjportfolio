@@ -3,7 +3,7 @@
 // querySelector('.xxx') > class로 이름을 지었을 때
 
 /* ───────── 메인 슬라이드 설정 (여기 숫자만 바꾸면 됩니다) ───────── */
-const HOLD_MS = 5000;   // 카드가 멈춰 있는 시간 (10초)
+const HOLD_MS = 2000;   // 카드가 멈춰 있는 시간 (2초)
 const SLIDE_MS = 900;    // 카드가 오른쪽 → 왼쪽으로 이동하는 시간 (0.9초)
 const MIN_CARDS = 6;     // 슬라이드가 끊기지 않게 필요한 최소 카드 수
 const DRAG_SNAP = true;  // 끌다 놓았을 때 가장 가까운 카드 위치로 맞출지 (false면 놓은 자리에서 멈춤)
