@@ -16,7 +16,7 @@ const menuButton = document.querySelector('.menu-toggle');
       video:'https://www.youtube.com/embed/gzr2dd4GUfE?si=YYzMIBBuzwEh6CWJ',
       tags: ['VIDEO EDITING', 'STARCRAFT', 'PROMOTION'],
       info: '1920*1080, 29.97 FPS, 17 Days, 1인 제작',
-      contribution: 'After Effects - 100%',
+      contribution: 'After Effects - 30% || Premiere Pro - 20% || 촬영본 - 50%', 
       concept: '스타크래프트 1:1 시청자 매칭 리그 DNTV 유튜브 홍보영상으로, '+ 
       '전 레전드 저그 프로게이머 ‘박태민’을 초청하여 [저그의 날]을 지정. '+
       'DNTV 시청자들과 박태민이 함께하고, 즐길 수 있으며 기대감을 높이기 위해 영상을 제작.'
