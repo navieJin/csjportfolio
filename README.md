@@ -51,7 +51,7 @@ index.html을 더블클릭(file://)으로 열면 프로젝트 카드가 보이�
       tags, info, contribution, concept
 
   예) 새 작품 "sample"을 추가하려면
-      - mainData.json / workData.json에 id가 "sample"인 항목 추가
+      - workData.json에 id가 "sample"인 항목 추가
       - app.js의 projects에 sample: { ... } 추가
       - assets/ 폴더에 카드 이미지 추가
 

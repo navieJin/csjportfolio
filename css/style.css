@@ -850,11 +850,14 @@ button {
 .dialog-media {
     background: #06070a;
     display: flex;
-    align-items: center
+    align-items: center;
+    width: 100%;
+    height: 100%;
 }
 
 .dialog-media img {
     width: 100%;
+    height: 100%;
     display: block;
     object-fit: contain
 }
