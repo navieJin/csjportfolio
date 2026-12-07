@@ -42,7 +42,7 @@
   {
     "id": "animal",
     "image": "assets/animal.png",
-    "alt": "Abandoned dog",
+    "alt": "동물보호 관리시스템",
     "category": "INFOGRAPHIC",
     "title": "동물보호 관리시스템",
     "description": "유기견 보호 인포그래픽 영상"
@@ -56,7 +56,7 @@
     "description": "지리적표시제도 필수교육 홍보영상"
   },
   {
-    "id": "3D_GRAPHICS",
+    "id": "ageRating",
     "image": "assets/연령고지.png",
     "alt": "AGE RATING",
     "category": "3D GRAPHICS",

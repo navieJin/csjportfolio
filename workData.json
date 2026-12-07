@@ -56,7 +56,7 @@
     "description": "지리적표시제도 필수교육 홍보영상"
   }, 
   {
-    "id": "3D_GRAPHICS",
+    "id": "ageRating",
     "image": "assets/연령고지.png",
     "alt": "AGE RATING",
     "category": "3D GRAPHICS",
@@ -64,4 +64,3 @@
     "description": "미니어처 3D 연령고지 영상"
   }  
 ]
-
