@@ -850,9 +850,19 @@ button {
 .dialog-media {
     background: #06070a;
     display: flex;
-    align-items: center;
+    align-items: center;        /* 세로 가운데 */
+    justify-content: center;    /* 가로 가운데 */
+    align-self: stretch;        /* 오른쪽 글 영역 높이만큼 늘어남 */
     width: 100%;
-    height: 100%;
+    min-height: 100%;
+}
+
+.dialog-media iframe {
+    display: block;
+    width: 100%;                /* 칸 너비에 맞춰 자동 확대/축소 */
+    height: auto;
+    aspect-ratio: 16 / 9;       /* 16:9 비율을 유지하며 높이가 자동 계산됨 */
+    border: 0;
 }
 
 .dialog-media img {
