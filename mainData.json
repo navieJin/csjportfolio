@@ -19,7 +19,7 @@
     "id": "demon",
     "image": "assets/demon.jpg",
     "alt": "마왕의 게임",
-    "category": "PROMOTION",
+    "category": "AI PROMOTION",
     "title": "마왕의 게임",
     "description": "소설 티저 영상 기획"
   },
@@ -62,5 +62,37 @@
     "category": "3D GRAPHICS",
     "title": "MINIATURE 3D 연령고지",
     "description": "미니어처 3D 연령고지 영상"
-  }   
+  },
+    {
+    "id": "crimeScene",
+    "image": "assets/crimeScene.jpg",
+    "alt": "Crime Scene Title",
+    "category": "Title Movie",
+    "title": "Crime Scene Title",
+    "description": "예능 프로그램 타이틀 영상"
+  },
+    {
+    "id": "hangro",
+    "image": "assets/hangro.png",
+    "alt": "항로표지공사 홍보영상",
+    "category": "항로표지공사 홍보영상",
+    "title": "항로표지공사 홍보영상",
+    "description": "항로표지공사 필수교육 홍보영상"
+  },
+    {
+    "id": "playList_01",
+    "image": "assets/playList_01.png",
+    "alt": "My PlayList_01",
+    "category": "PlayList",
+    "title": "내만내듣 플레이리스트 - 01",
+    "description": "플레이리스트 영상"
+  },
+      {
+    "id": "playList_02",
+    "image": "assets/playList_02.png",
+    "alt": "My PlayList_02",
+    "category": "PlayList",
+    "title": "내만내듣 플레이리스트 - 02",
+    "description": "플레이리스트 영상"
+  }    
 ]

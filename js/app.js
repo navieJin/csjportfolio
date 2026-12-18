@@ -32,7 +32,7 @@ const menuButton = document.querySelector('.menu-toggle');
       concept: 'STRESS OFF!' + ' 스트레스를 끄고, 나를 켜다'
     },
     demon: { title: '마왕의 게임',
-      type: 'NOVEL PROMOTION',
+      type: 'AI USED NOVEL PROMOTION',
       description: '소설의 세계관과 주요 장면을 영상으로 소개하기 위한 티저 기획 프로젝트입니다.',
       image: 'assets/demon.jpg',
       video:'https://www.youtube.com/embed/tG8ZLfn70Gk?si=VxAGtPZT34A_pWlp',
@@ -93,7 +93,47 @@ const menuButton = document.querySelector('.menu-toggle');
       info: '1920*1080, 29.97 FPS, 3 Days, 1인 제작',
       contribution: 'Blender - 80%, After Effects - 10%, Premiere Pro - 10%',
       concept: '기차와 버스가 운행하는 작은 미니어처 교통 세계를 구현하여 연령고지 정보를 친근하고 자연스럽게 전달하는 것을 목표로 제작. 로우폴리 스타일의 단순화된 형태와 밝고 부드러운 색감을 활용하여 아기자기한 공간을 구성하고, 카메라 이동과 오브젝트 애니메이션을 통해 시각적인 재미를 더함. 마지막에는 숫자 15를 강조하여 시청 연령 정보를 명확하게 전달하도록 연출.'
-    }        
+    },
+    crimeScene: { title: 'Crime Scene Title',
+      type: 'PROGRAM TITLE VIDEO',
+      description: '범죄 스릴러 수사 예능 타이틀 영상입니다.',
+      image: 'assets/crimeScene.jpg',
+      video:'https://www.youtube.com/embed/AqY7xDcu5V8?si=awRBxMzp7SVPBYsg',
+      tags: ['VIDEO EDITING', 'CRIMESCENE', 'SUSPECT'],
+      info: '1920*1080, 29.97 FPS, 5 Days, 1인 제작',
+      contribution: 'After Effects - 50% || Premiere Pro - 10% || Illustrator - 35% || Photoshop - 5%',
+      concept: '사건 현장부터 용의자 추리와 범인 검거까지, 긴장감 넘치는 수사 과정을 담아낸 크라임씬 타이틀 모션그래픽.'
+    },
+      hangro: { title: '항로표지공사 홍보영상',
+      type: 'E러닝 교육영상',
+      description: '항로표지공사 필수교육 홍보영상입니다.',
+      image: 'assets/hangro.png',
+      video:'https://www.youtube.com/embed/bx_NgsNjKJA?si=pbXp0eot84UI1BEh',
+      tags: ['항로표지공사', '계약업무', '필수교육'],
+      info: '1920*1080, 29.97 FPS, 2 Days, 1인 제작',
+      contribution: 'After Effects - 50% || Photoshop - 50%',
+      concept: '항로표지공사 필수교육 홍보영상'
+  },
+      playList_01: { title: '내만내듣 플레이리스트 - 01',
+      type: 'Music PlayList',
+      description: '내가 만들어서 내가 들으려고 만든 플레이리스트 첫번째 영상',
+      image: 'assets/playList_01.png',
+      video:'https://www.youtube.com/embed/Vp2BQMzSvGw?si=5gZ-6SMHOqAa7wdo',
+      tags: ['Music', '락발라드', 'PlayList', '8090갬성', '지르고싶다'],
+      info: '1920*1080, 29.97 FPS, 1 Days, 1인 제작',
+      contribution: 'Photoshop - 50% || Premiere Pro - 30% || AfterEffect - 20%',
+      concept: '노동요를 찾다찾다 시간뺏기는게 싫어서 내가 만들어 내가 들으려고 만든 노동요 플레이리스트 첫번째 영상입니다.'
+  },
+        playList_02: { title: '내만내듣 플레이리스트 - 02',
+      type: 'Music PlayList',
+      description: '내가 만들어서 내가 들으려고 만든 플레이리스트 두번째 영상',
+      image: 'assets/playList_02.png',
+      video:'https://www.youtube.com/embed/VupdNe96w0k?si=vg1jXnbQgeUz4w3b',
+      tags: ['Music', '씨야', 'PlayList', '노동요', '사랑해요김연지'],
+      info: '1920*1080, 29.97 FPS, 1 Days, 1인 제작',
+      contribution: 'Photoshop - 50% || Premiere Pro - 30% || AfterEffect - 20%',
+      concept: '노동요를 찾다찾다 시간뺏기는게 싫어서 내가 만들어 내가 들으려고 만든 노동요 플레이리스트 두번째 영상입니다.'
+  }
   };
   const dialog = document.querySelector('.project-dialog');
   const dialogImage = document.querySelector('#dialog-image');
