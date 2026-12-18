@@ -94,7 +94,7 @@ const menuButton = document.querySelector('.menu-toggle');
       contribution: 'Blender - 80%, After Effects - 10%, Premiere Pro - 10%',
       concept: '기차와 버스가 운행하는 작은 미니어처 교통 세계를 구현하여 연령고지 정보를 친근하고 자연스럽게 전달하는 것을 목표로 제작. 로우폴리 스타일의 단순화된 형태와 밝고 부드러운 색감을 활용하여 아기자기한 공간을 구성하고, 카메라 이동과 오브젝트 애니메이션을 통해 시각적인 재미를 더함. 마지막에는 숫자 15를 강조하여 시청 연령 정보를 명확하게 전달하도록 연출.'
     },
-    crimeScene: { title: 'Crime Scene Title',
+    crimeScene: { title: '추리게임 크라임씬 Title',
       type: 'PROGRAM TITLE VIDEO',
       description: '범죄 스릴러 수사 예능 타이틀 영상입니다.',
       image: 'assets/crimeScene.jpg',
