@@ -141,8 +141,8 @@ const menuButton = document.querySelector('.menu-toggle');
       video:'https://www.youtube.com/embed/ahCEcoQScao?si=_Mzcg47g_fSYMTza',
       tags: ['원산지표기', '원산지표시제도', '공익광고', '캠페인영상', '정책홍보'],
       info: '1920*1080, 29.97 FPS, 4 Days, 1인 제작',
-      contribution: 'Google Flow - 35%', 'Premiere Pro - 25%', 'Claude AI - 15%', 'AfterEffect - 15%', 'Photoshop- 5%', 'ChatGPT - 5%'
-      concept: '수사 드라마와 추리극을 결합한 스토리텔링형 공익 캠페인. 사건의 진실을 추적하는 듯한 긴장감 있는 연출로 시청자의 호기심을 유도하고, 음식의 원산지를 밝혀내는 과정을 통해 원산지 표시의 필요성을 자연스럽게 전달한다. 초반에는 어두운 분위기와 미스터리한 연출로 몰입감을 높이고, 중반부터는 음식점과 식재료를 보여주며 정보 전달에 집중한다. 마지막에는 밝고 친근한 분위기로 전환해  "원산지표기, 선택이 아닌 의무입니다" 라는 핵심 메시지를 강조한다.'
+      contribution: 'Google Flow - 35% || Premiere Pro - 25% || Claude AI - 15% || AfterEffect - 15% || Photoshop- 5% || ChatGPT - 5%',
+      concept: '수사 드라마의 긴장감과 코믹한 반전 요소를 결합한 반전형 공익 캠페인. 초반에는 심각한 사건을 추적하는 수사 드라마 형식으로 시작해 시청자의 호기심과 몰입감을 유도한다. 마치 중대한 범죄 사건을 파헤치는 듯한 무겁고 진지한 분위기를 연출하지만, 이야기가 전개될수록 예상치 못한 코믹한 반전을 통해 분위기를 전환한다. 진지한 수사극과 유쾌한 반전의 대비를 활용해 원산지 표시라는 다소 딱딱한 정책 정보를 재미있고 인상적으로 전달한다. 이를 통해 시청자의 흥미를 끌어내는 동시에 원산지 표시의 중요성을 자연스럽게 각인시키는 것이 핵심 콘셉트다.'
   }
   };
   const dialog = document.querySelector('.project-dialog');
