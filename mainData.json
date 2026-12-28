@@ -87,12 +87,20 @@
     "title": "내만내듣 플레이리스트 - 01",
     "description": "플레이리스트 영상"
   },
-      {
+    {
     "id": "playList_02",
     "image": "assets/playList_02.png",
     "alt": "My PlayList_02",
     "category": "PlayList",
     "title": "내만내듣 플레이리스트 - 02",
     "description": "플레이리스트 영상"
-  }    
+  },
+     {
+    "id": "Country_of_Origin_Labeling_System",
+    "image": "assets/원산지.jpg",
+    "alt": "Country of Origin Labeling System",
+    "category": "Campaign",
+    "title": "원산지표기 AI 캠페인 영상",
+    "description": "공익광고 캠페인 영상"
+  }   
 ]

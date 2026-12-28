@@ -124,7 +124,7 @@ const menuButton = document.querySelector('.menu-toggle');
       contribution: 'Photoshop - 50% || Premiere Pro - 30% || AfterEffect - 20%',
       concept: '노동요를 찾다찾다 시간뺏기는게 싫어서 내가 만들어 내가 들으려고 만든 노동요 플레이리스트 첫번째 영상입니다.'
   },
-        playList_02: { title: '내만내듣 플레이리스트 - 02',
+      playList_02: { title: '내만내듣 플레이리스트 - 02',
       type: 'Music PlayList',
       description: '내가 만들어서 내가 들으려고 만든 플레이리스트 두번째 영상',
       image: 'assets/playList_02.png',
@@ -133,6 +133,16 @@ const menuButton = document.querySelector('.menu-toggle');
       info: '1920*1080, 29.97 FPS, 1 Days, 1인 제작',
       contribution: 'Photoshop - 50% || Premiere Pro - 30% || AfterEffect - 20%',
       concept: '노동요를 찾다찾다 시간뺏기는게 싫어서 내가 만들어 내가 들으려고 만든 노동요 플레이리스트 두번째 영상입니다.'
+  },
+      Country_of_Origin_Labeling_System: { title: '원산지표기 AI 캠페인 영상',
+      type: '공익광고',
+      description: '공익광고 캠페인 영상',
+      image: 'assets/원산지.jpg',
+      video:'https://www.youtube.com/embed/ahCEcoQScao?si=_Mzcg47g_fSYMTza',
+      tags: ['원산지표기', '원산지표시제도', '공익광고', '캠페인영상', '정책홍보'],
+      info: '1920*1080, 29.97 FPS, 4 Days, 1인 제작',
+      contribution: 'Google Flow - 35%', 'Premiere Pro - 25%', 'Claude AI - 15%', 'AfterEffect - 15%', 'Photoshop- 5%', 'ChatGPT - 5%'
+      concept: '수사 드라마와 추리극을 결합한 스토리텔링형 공익 캠페인. 사건의 진실을 추적하는 듯한 긴장감 있는 연출로 시청자의 호기심을 유도하고, 음식의 원산지를 밝혀내는 과정을 통해 원산지 표시의 필요성을 자연스럽게 전달한다. 초반에는 어두운 분위기와 미스터리한 연출로 몰입감을 높이고, 중반부터는 음식점과 식재료를 보여주며 정보 전달에 집중한다. 마지막에는 밝고 친근한 분위기로 전환해  "원산지표기, 선택이 아닌 의무입니다" 라는 핵심 메시지를 강조한다.'
   }
   };
   const dialog = document.querySelector('.project-dialog');
