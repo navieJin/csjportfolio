@@ -138,7 +138,7 @@ const menuButton = document.querySelector('.menu-toggle');
       type: '공익광고',
       description: '공익광고 캠페인 영상',
       image: 'assets/원산지.jpg',
-      video:'https://www.youtube.com/embed/ahCEcoQScao?si=_Mzcg47g_fSYMTza',
+      video:'https://www.youtube.com/embed/v6UKzeli5xI?si=ubQx6qIJWa0_qjr9',
       tags: ['원산지표기', '원산지표시제도', '공익광고', '캠페인영상', '정책홍보'],
       info: '1920*1080, 29.97 FPS, 4 Days, 1인 제작',
       contribution: 'Google Flow - 35% || Premiere Pro - 25% || Claude AI - 15% || AfterEffect - 15% || Photoshop- 5% || ChatGPT - 5%',
