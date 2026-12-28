@@ -140,7 +140,7 @@ const menuButton = document.querySelector('.menu-toggle');
       image: 'assets/원산지.jpg',
       video:'https://www.youtube.com/embed/EiyiFcOuCkI?si=no0xl52rwf3B6jQQ',
       tags: ['원산지표기', '원산지표시제도', '공익광고', '캠페인영상', '정책홍보'],
-      info: '1920*1080, 29.97 FPS, 4 Days, 1인 제작',
+      info: '1920*1080, 29.97 FPS, 6 Days, 1인 제작',
       contribution: 'Google Flow - 35% || Premiere Pro - 25% || Claude AI - 15% || AfterEffect - 15% || Photoshop- 5% || ChatGPT - 5%',
       concept: '수사 드라마의 긴장감과 코믹한 반전 요소를 결합한 반전형 공익 캠페인. 초반에는 심각한 사건을 추적하는 수사 드라마 형식으로 시작해 시청자의 호기심과 몰입감을 유도한다. 마치 중대한 범죄 사건을 파헤치는 듯한 무겁고 진지한 분위기를 연출하지만, 이야기가 전개될수록 예상치 못한 코믹한 반전을 통해 분위기를 전환한다. 진지한 수사극과 유쾌한 반전의 대비를 활용해 원산지 표시라는 다소 딱딱한 정책 정보를 재미있고 인상적으로 전달한다. 이를 통해 시청자의 흥미를 끌어내는 동시에 원산지 표시의 중요성을 자연스럽게 각인시키는 것이 핵심 콘셉트다.'
   }
