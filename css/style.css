@@ -678,9 +678,9 @@ button {
 .contact-details a {
     display: flex;
     align-items: center;
-    gap: 13px;
+    gap: 28px;
     background: rgba(30, 29, 36, .82);
-    padding: 11px 15px;
+    padding: 1px 55px;
     border-radius: 4px;
     font-size: 10px;
     color: #e0e0e7;
