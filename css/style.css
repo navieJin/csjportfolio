@@ -188,9 +188,9 @@ button {
 }
 
 .eyebrow {
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: #a5a7b2;
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: #eaebf0;
     margin: 0 0 13px;
     text-transform: uppercase
 }
@@ -703,7 +703,7 @@ button {
 
 .contact-title {
     text-align: center;
-    margin: 70px 0 0
+    margin: 50px 0 0
 }
 
 .contact-title h2 {
@@ -715,7 +715,7 @@ button {
 }
 
 .contact-title>p:not(.eyebrow) {
-    font-size: 12px;
+    font-size: 15px;
     letter-spacing: 1.3px;
     color: #c4c5cc;
     margin: 0
@@ -908,6 +908,25 @@ button {
     font-size: 9px;
     letter-spacing: 1px;
     color: #69aaff
+}
+
+/* 주요기능 링크 (설명 아래) */
+.dialog-copy>a.dialog-feature {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 12px;
+    border: 1px solid #69aaff;
+    font-size: 10px;
+    transition: background .25s, color .25s;
+}
+
+.dialog-copy>a.dialog-feature:hover {
+    background: #69aaff;
+    color: #06070a;
+}
+
+.dialog-copy>a.dialog-feature[hidden] {
+    display: none;
 }
 
 .reveal {
@@ -1193,4 +1212,3 @@ button {
         transform: none
     }
 }
-

@@ -14,6 +14,7 @@ const menuButton = document.querySelector('.menu-toggle');
       description: '스타크래프트 게임 플레이를 소재로 구성한 유튜브 프로모션 영상입니다.',
       image: 'assets/zerg.jpg',
       video:'https://www.youtube.com/embed/tYbNUW_XPeM?si=wglmino_cLknMvzt',
+      // gif: 'assets/gif/zerg.gif',   ← GIF 파일을 넣고 앞의 // 를 지우면 '주요기능' 링크가 나타납니다
       tags: ['VIDEO EDITING', 'STARCRAFT', 'PROMOTION'],
       info: '1920*1080, 29.97 FPS, 17 Days, 1인 제작',
       contribution: 'After Effects - 30% || Premiere Pro - 20% || 촬영본 - 50%', 
@@ -138,6 +139,7 @@ const menuButton = document.querySelector('.menu-toggle');
       type: '공익광고',
       description: '공익광고 캠페인 영상',
       image: 'assets/원산지.jpg',
+      gif: 'assets/gif/previz.gif',
       video:'https://www.youtube.com/embed/EiyiFcOuCkI?si=no0xl52rwf3B6jQQ',
       tags: ['원산지표기', '원산지표시제도', '공익광고', '캠페인영상', '정책홍보'],
       info: '1920*1080, 29.97 FPS, 6 Days, 1인 제작',
@@ -164,6 +166,16 @@ const menuButton = document.querySelector('.menu-toggle');
     document.querySelector('#dialog-contribution').textContent = project.contribution;
     document.querySelector('#dialog-concept').textContent = project.concept;
     dialogImage.src = project.video;
+
+    // 주요기능 링크: project.gif 값이 있을 때만 보이고, 새 창으로 GIF를 엽니다.
+    const featureLink = document.querySelector('#dialog-feature');
+    if (project.gif) {
+      featureLink.href = project.gif;
+      featureLink.hidden = false;
+    } else {
+      featureLink.hidden = true;
+      featureLink.removeAttribute('href');
+    }
     document.querySelector('#dialog-tags').innerHTML = project.tags.map(tag => `<span>${tag}</span>`).join('');
   }
 
@@ -201,6 +213,3 @@ const menuButton = document.querySelector('.menu-toggle');
     }
   }), { rootMargin: '-35% 0px -55% 0px' });
   sections.forEach(section => navObserver.observe(section));
-
-
-
